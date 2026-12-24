@@ -1,0 +1,4 @@
+# The tests compare these files byte by byte
+data/** -text
+tests/golden/** -text
+tests/fixture/** -text

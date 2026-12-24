@@ -1,0 +1,5 @@
+An information retrieval system or mini search engine indexes a collection of local text documents.
+Before building the inverted index, the text processor performs text normalization and tokenization.
+Each word in the inverted index points to a posting list that records document identifiers, term frequency, and word positions.
+Boolean search uses set intersection for AND queries and set union for OR queries, while phrase search uses positional matching to find exact phrases.
+Relevance ranking combines term frequency and inverse document frequency to score matching documents.

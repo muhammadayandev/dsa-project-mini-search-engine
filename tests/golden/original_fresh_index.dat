@@ -1,0 +1,342 @@
+DOC_COUNT 6
+WORD_COUNT 233
+sorting 6 1 1 2
+efficiently 1 1 1 33
+linked 1 2 2 40 46
+linked 2 1 1 55
+maintains 3 1 1 17
+inverse 5 1 1 78
+pop 1 1 1 76
+of 1 1 1 49
+of 2 1 1 57
+of 3 2 2 6 46
+of 4 1 1 30
+of 5 1 1 11
+average 2 1 1 67
+implemented 4 1 1 45
+parent 4 1 1 20
+on 6 2 2 41 51
+undo 1 1 1 82
+called 3 1 1 31
+or 4 1 1 25
+or 5 2 2 4 60
+table 2 2 2 2 22
+stacks 1 1 1 42
+function 2 1 1 26
+composed 3 1 1 5
+while 5 1 1 62
+when 2 1 1 36
+separate 2 1 1 51
+last 1 1 1 67
+large 6 1 1 42
+topics 6 1 1 6
+step 6 1 1 29
+specialized 3 1 1 37
+elements 6 1 1 16
+prefix 3 2 2 33 61
+maps 2 1 1 8
+phrases 5 1 1 71
+index 2 2 2 19 31
+index 5 2 2 19 33
+set 5 2 2 51 57
+extract 4 2 2 54 78
+concept 1 1 1 5
+structure 1 1 1 14
+structure 2 1 1 6
+structure 3 1 1 40
+divides 6 1 1 21
+indexed 3 1 1 56
+two 2 1 1 37
+than 4 1 1 24
+processor 5 1 1 22
+hash 2 6 6 1 21 25 43 61 63
+hash 6 1 1 34
+all 3 1 1 55
+a 1 5 5 3 12 45 57 63
+a 2 8 8 0 4 20 24 33 45 54 74
+a 3 8 8 7 13 28 32 36 44 49 59
+a 4 7 7 0 3 13 40 47 63 67
+a 5 2 2 9 36
+a 6 2 2 8 22
+that 1 1 1 22
+that 2 1 1 7
+that 4 1 1 7
+that 5 1 1 39
+an 2 2 2 17 29
+an 5 1 1 0
+common 1 1 1 34
+common 3 1 1 60
+follows 1 1 1 65
+indexes 5 1 1 8
+as 1 1 1 25
+as 4 1 1 66
+at 2 1 1 59
+at 4 2 2 18 37
+at 6 1 1 27
+order 3 1 1 19
+order 6 1 1 60
+push 1 1 1 74
+greater 4 1 1 23
+non 3 1 1 73
+their 4 1 1 74
+priority 4 1 1 68
+priority 6 1 1 48
+the 1 2 2 60 66
+the 2 1 1 41
+the 4 5 5 9 16 28 34 38
+the 5 3 3 17 20 31
+be 1 1 1 31
+outperform 6 1 1 38
+records 5 1 1 40
+insert 4 1 1 52
+trees 3 2 2 0 70
+deletion 1 1 1 27
+among 6 1 1 61
+word 2 2 2 35 71
+word 5 2 2 29 46
+organizes 1 1 1 15
+by 4 1 1 73
+local 5 1 1 12
+down 6 1 1 56
+efficient 2 1 1 14
+efficient 6 1 1 30
+mini 2 1 1 75
+mini 5 1 1 5
+and 1 8 8 9 16 28 43 56 72 75 81
+and 3 3 3 10 26 68
+and 4 3 3 50 53 77
+and 5 5 5 26 45 54 56 77
+and 6 4 4 1 36 47 54
+same 2 1 1 42
+so 1 1 1 21
+intersection 5 1 1 52
+property 4 1 1 11
+contains 1 1 1 54
+data 1 5 5 0 13 18 36 55
+data 2 1 1 5
+data 3 3 3 3 39 75
+data 6 1 1 10
+operations 1 2 2 23 77
+operations 4 1 1 56
+can 1 1 1 30
+linear 1 1 1 35
+linear 3 1 1 74
+linear 6 2 2 13 39
+element 4 1 1 36
+array 2 1 1 30
+array 4 1 1 49
+array 6 1 1 24
+node 1 2 2 53 62
+node 3 1 1 9
+node 4 1 1 21
+systems 3 1 1 80
+to 1 1 1 59
+to 2 2 2 10 27
+to 3 2 2 20 62
+to 4 2 2 27 70
+to 5 3 3 35 68 81
+to 6 1 1 58
+dynamic 4 1 1 48
+handling 2 1 1 49
+sort 6 1 1 46
+system 5 1 1 3
+pointer 1 1 1 58
+tokenization 5 1 1 27
+performs 5 1 1 23
+allow 3 1 1 21
+list 1 1 1 47
+list 2 1 1 56
+list 5 1 1 38
+computer 1 1 1 7
+lookup 2 2 2 15 72
+words 2 1 1 39
+words 3 1 1 57
+up 6 1 1 53
+queues 1 1 1 44
+queues 6 1 1 49
+produce 2 1 1 40
+tables 2 1 1 64
+tables 6 1 1 35
+insertion 1 1 1 26
+insertion 3 1 1 25
+autocomplete 3 1 1 65
+searching 1 1 1 29
+searching 6 1 1 0
+exact 5 1 1 70
+collection 5 1 1 10
+boolean 5 1 1 48
+max 4 4 4 14 41 55 64
+inverted 2 1 1 18
+inverted 5 2 2 18 32
+different 2 1 1 38
+sequentially 6 1 1 17
+documents 4 1 1 72
+documents 5 2 2 14 84
+storing 3 1 1 43
+term 5 2 2 43 75
+normalization 5 1 1 25
+nodes 1 1 1 50
+nodes 3 1 1 12
+arrays 1 1 1 39
+sharing 3 1 1 58
+values 2 1 1 11
+out 1 1 1 70
+tree 3 3 3 16 34 38
+tree 4 1 1 6
+suggestions 3 1 1 66
+hierarchical 3 1 1 2
+maximum 4 1 1 35
+next 1 1 1 61
+each 1 1 1 52
+each 2 1 1 60
+each 4 1 1 19
+each 5 1 1 28
+each 6 1 1 28
+collections 6 1 1 44
+posting 5 1 1 37
+before 5 1 1 15
+results 4 1 1 81
+results 6 1 1 64
+whereas 6 1 1 18
+features 1 1 1 83
+retrieval 3 1 1 79
+retrieval 5 1 1 2
+stores 1 1 1 17
+stores 2 1 1 53
+are 1 1 1 2
+are 3 2 2 1 71
+are 6 1 1 4
+first 1 1 1 69
+document 5 2 2 41 79
+children 4 1 1 32
+entries 2 1 1 58
+consists 1 1 1 48
+child 3 1 1 11
+maintain 6 1 1 59
+complete 4 1 1 4
+union 5 1 1 58
+ranked 4 1 1 80
+ranked 6 1 1 62
+university 6 1 1 9
+also 3 1 1 30
+frequency 5 3 3 44 76 80
+science 1 1 1 8
+used 3 1 1 41
+complexity 2 1 1 69
+structures 1 2 2 1 37
+structures 3 2 2 4 76
+structures 6 2 2 11 32
+engineering 1 1 1 11
+provide 2 1 1 65
+provide 3 1 1 63
+logarithmic 4 1 1 58
+strings 3 1 1 47
+collision 2 2 2 46 48
+using 2 1 1 50
+using 4 1 1 46
+lists 1 1 1 41
+chaining 2 1 1 52
+uses 2 1 1 23
+uses 5 2 2 50 65
+top 4 1 1 79
+relevance 4 1 1 75
+relevance 5 1 1 72
+in 1 3 3 6 19 68
+in 2 2 2 16 73
+in 3 2 2 48 77
+in 4 2 2 12 57
+in 5 1 1 30
+in 6 2 2 7 25
+engine 2 1 1 77
+engine 3 1 1 51
+engine 5 1 1 7
+rely 6 1 1 50
+is 2 1 1 3
+is 3 1 1 35
+is 4 3 3 2 22 43
+find 5 1 1 69
+positional 5 1 1 66
+information 3 1 1 78
+information 5 1 1 1
+score 4 1 1 76
+score 5 1 1 82
+occurs 2 1 1 47
+supports 1 1 1 73
+supports 4 1 1 51
+principle 1 1 1 71
+performed 1 1 1 32
+core 6 1 1 5
+heap 4 5 5 1 10 15 42 65
+heap 6 1 1 45
+engines 4 1 1 61
+scans 6 1 1 15
+organize 4 1 1 71
+binary 3 3 3 14 23 69
+binary 4 1 1 5
+binary 6 1 1 19
+half 6 1 1 26
+fast 2 1 1 66
+fast 3 2 2 22 64
+trie 3 2 2 29 52
+scanning 6 1 1 40
+history 1 1 1 80
+value 2 1 1 44
+course 6 1 1 12
+satisfies 4 1 1 8
+vocabulary 3 1 1 45
+placing 4 1 1 33
+queue 4 1 1 69
+ranking 5 1 1 73
+time 2 1 1 68
+time 4 1 1 59
+use 4 1 1 62
+queries 5 2 2 55 61
+building 5 1 1 16
+where 1 1 1 51
+search 1 1 1 79
+search 2 2 2 34 76
+search 3 3 3 15 24 50
+search 4 1 1 60
+search 5 3 3 6 49 64
+search 6 3 3 14 20 63
+bucket 2 1 1 62
+combines 5 1 1 74
+essential 3 1 1 72
+phrase 5 1 1 63
+compute 2 1 1 28
+like 6 1 1 33
+text 5 3 3 13 21 24
+text 6 1 1 43
+sorted 3 1 1 18
+sorted 6 1 1 23
+key 4 1 1 17
+tries 3 1 1 67
+tries 6 1 1 37
+stack 1 1 1 64
+keys 2 1 1 9
+keys 4 1 1 29
+such 1 1 1 24
+fundamental 1 1 1 4
+positions 5 1 1 47
+identifiers 5 1 1 42
+traversal 3 2 2 27 53
+points 5 1 1 34
+for 1 1 1 78
+for 2 2 2 12 70
+for 3 1 1 42
+for 5 2 2 53 59
+locates 3 1 1 54
+equal 4 1 1 26
+include 1 1 1 38
+indexing 6 1 1 31
+algorithms 6 2 2 3 57
+commonly 4 1 1 44
+software 1 1 1 10
+highly 2 1 1 13
+from 2 1 1 32
+root 3 1 1 8
+root 4 1 1 39
+memory 1 1 1 20
+its 4 1 1 31
+heapify 6 2 2 52 55
+matching 5 2 2 67 83

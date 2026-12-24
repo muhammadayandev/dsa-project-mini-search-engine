@@ -1,0 +1,39 @@
+{
+    "version": 6,
+    "cmakeMinimumRequired": { "major": 3, "minor": 25, "patch": 0 },
+    "configurePresets": [
+        {
+            "name": "ucrt64",
+            "hidden": true,
+            "generator": "Ninja",
+            "binaryDir": "$penv{LOCALAPPDATA}/MiniSearchEngine/build-${presetName}",
+            "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Windows" },
+            "environment": { "PATH": "C:/msys64/ucrt64/bin;$penv{PATH}" },
+            "cacheVariables": {
+                "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe",
+                "CMAKE_MAKE_PROGRAM": "C:/msys64/ucrt64/bin/ninja.exe",
+                "CMAKE_PREFIX_PATH": "C:/msys64/ucrt64"
+            }
+        },
+        {
+            "name": "debug",
+            "displayName": "Debug (MSYS2 UCRT64)",
+            "inherits": "ucrt64",
+            "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+        },
+        {
+            "name": "release",
+            "displayName": "Release (MSYS2 UCRT64)",
+            "inherits": "ucrt64",
+            "cacheVariables": { "CMAKE_BUILD_TYPE": "Release" }
+        }
+    ],
+    "buildPresets": [
+        { "name": "debug", "configurePreset": "debug" },
+        { "name": "release", "configurePreset": "release" }
+    ],
+    "testPresets": [
+        { "name": "debug", "configurePreset": "debug", "output": { "outputOnFailure": true } },
+        { "name": "release", "configurePreset": "release", "output": { "outputOnFailure": true } }
+    ]
+}

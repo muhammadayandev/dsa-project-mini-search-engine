@@ -1,0 +1,10 @@
+# Private or generated files that stay on this PC
+/*.pdf
+/*.exe
+/backup_*/
+/Claude outputs/
+/release-check/
+/.vscode/
+/data/history.txt
+/data/index.dat
+/data/index.meta

@@ -1,0 +1,5 @@
+Data structures are a fundamental concept in computer science and software engineering.
+A data structure organizes and stores data in memory so that operations such as insertion, deletion, and searching can be performed efficiently.
+Common linear data structures include arrays, linked lists, stacks, and queues.
+A linked list consists of nodes where each node contains data and a pointer to the next node.
+A stack follows the last in first out principle and supports push and pop operations for search history and undo features.

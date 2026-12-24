@@ -1,0 +1,5 @@
+Trees are hierarchical data structures composed of a root node and child nodes.
+A binary search tree maintains sorted order to allow fast binary search, insertion, and traversal.
+A trie, also called a prefix tree, is a specialized tree data structure used for storing a vocabulary of strings.
+In a search engine, trie traversal locates all indexed words sharing a common prefix to provide fast autocomplete suggestions.
+Tries and binary trees are essential non-linear data structures in information retrieval systems.

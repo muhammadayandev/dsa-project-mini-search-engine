@@ -1,0 +1,28 @@
+#include <windows.h>
+
+// Qt uses the icon named IDI_ICON1 for the window and the taskbar too
+IDI_ICON1 ICON "@CMAKE_CURRENT_SOURCE_DIR@/resources/app.ico"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+PRODUCTVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Mini Search Engine"
+            VALUE "FileVersion", "@PROJECT_VERSION@"
+            VALUE "InternalName", "MiniSearchEngine"
+            VALUE "OriginalFilename", "MiniSearchEngine.exe"
+            VALUE "ProductName", "Mini Search Engine"
+            VALUE "ProductVersion", "@PROJECT_VERSION@"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

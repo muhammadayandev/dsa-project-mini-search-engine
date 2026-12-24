@@ -1,0 +1,6 @@
+doc1_data_structures.txt
+doc2_hash_tables.txt
+doc3_trees_and_tries.txt
+doc4_heaps_and_priority_queues.txt
+doc5_search_engines.txt
+doc6_sorting_and_searching.txt

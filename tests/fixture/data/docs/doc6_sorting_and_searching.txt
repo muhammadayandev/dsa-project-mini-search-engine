@@ -1,0 +1,4 @@
+Searching and sorting algorithms are core topics in a university data structures course.
+Linear search scans elements sequentially, whereas binary search divides a sorted array in half at each step.
+Efficient indexing structures like hash tables and tries outperform linear scanning on large text collections.
+Heap sort and priority queues rely on heapify up and heapify down algorithms to maintain order among ranked search results.

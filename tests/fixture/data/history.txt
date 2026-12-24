@@ -1,0 +1,17 @@
+KEYWORD|0|dsa
+KEYWORD|2|hash
+BOOLEAN_AND|3|data AND structure AND search
+BOOLEAN_OR|6|data OR structure OR search
+PHRASE|2|"inverted index"
+PHRASE|0|"hash queue"
+KEYWORD|0|dijkistra
+KEYWORD|0|dijikistra
+KEYWORD|0|dijikistra
+KEYWORD|2|hash
+BOOLEAN_AND|3|data AND structures AND search
+BOOLEAN_OR|4|stack OR heap OR trie
+PHRASE|2|"inverted index"
+PHRASE|3|"data structures"
+KEYWORD|2|heap
+KEYWORD|2|hash
+BOOLEAN_AND|3|data AND structure

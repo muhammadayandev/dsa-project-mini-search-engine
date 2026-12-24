@@ -1,0 +1,5 @@
+A hash table is a data structure that maps keys to values for highly efficient lookup.
+In an inverted index, a hash table uses a hash function to compute an array index from a search word.
+When two different words produce the same hash value, a collision occurs.
+Collision handling using separate chaining stores a linked list of entries at each hash bucket.
+Hash tables provide fast average time complexity for word lookup in a mini search engine.

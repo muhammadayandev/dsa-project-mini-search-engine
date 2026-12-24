@@ -1,0 +1,4 @@
+A heap is a complete binary tree that satisfies the heap property.
+In a max heap, the key at each parent node is greater than or equal to the keys of its children, placing the maximum element at the root.
+A max heap is commonly implemented using a dynamic array and supports insert and extract max operations in logarithmic time.
+Search engines use a max heap as a priority queue to organize documents by their relevance score and extract top ranked results.

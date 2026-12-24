@@ -1,0 +1,1005 @@
+documents 6 words 475 vocabulary 233
+doc 1 doc1_data_structures.txt 84
+doc 2 doc2_hash_tables.txt 78
+doc 3 doc3_trees_and_tries.txt 81
+doc 4 doc4_heaps_and_priority_queues.txt 82
+doc 5 doc5_search_engines.txt 85
+doc 6 doc6_sorting_and_searching.txt 65
+word data -> 1:6.6800000000:5 3:4.0100000000:3 2:1.3400000000:1 6:1.3400000000:1
+word structures -> 1:3.1200000000:2 3:3.1200000000:2 6:3.1200000000:2
+word are -> 3:3.1200000000:2 1:1.5600000000:1 6:1.5600000000:1
+word a -> 2:8.0000000000:8 3:8.0000000000:8 4:7.0000000000:7 1:5.0000000000:5 5:2.0000000000:2 6:2.0000000000:2
+word fundamental -> 1:2.2500000000:1
+word concept -> 1:2.2500000000:1
+word in -> 1:3.0000000000:3 2:2.0000000000:2 3:2.0000000000:2 4:2.0000000000:2 6:2.0000000000:2 5:1.0000000000:1
+word computer -> 1:2.2500000000:1
+word science -> 1:2.2500000000:1
+word and -> 1:9.2300000000:8 5:5.7700000000:5 6:4.6200000000:4 3:3.4600000000:3 4:3.4600000000:3
+word software -> 1:2.2500000000:1
+word engineering -> 1:2.2500000000:1
+word structure -> 1:1.5600000000:1 2:1.5600000000:1 3:1.5600000000:1
+word organizes -> 1:2.2500000000:1
+word stores -> 1:1.8500000000:1 2:1.8500000000:1
+word memory -> 1:2.2500000000:1
+word so -> 1:2.2500000000:1
+word that -> 1:1.3400000000:1 2:1.3400000000:1 4:1.3400000000:1 5:1.3400000000:1
+word operations -> 1:3.6900000000:2 4:1.8500000000:1
+word such -> 1:2.2500000000:1
+word as -> 1:1.8500000000:1 4:1.8500000000:1
+word insertion -> 1:1.8500000000:1 3:1.8500000000:1
+word deletion -> 1:2.2500000000:1
+word searching -> 1:1.8500000000:1 6:1.8500000000:1
+word can -> 1:2.2500000000:1
+word be -> 1:2.2500000000:1
+word performed -> 1:2.2500000000:1
+word efficiently -> 1:2.2500000000:1
+word common -> 1:1.8500000000:1 3:1.8500000000:1
+word linear -> 6:3.1200000000:2 1:1.5600000000:1 3:1.5600000000:1
+word include -> 1:2.2500000000:1
+word arrays -> 1:2.2500000000:1
+word linked -> 1:3.6900000000:2 2:1.8500000000:1
+word lists -> 1:2.2500000000:1
+word stacks -> 1:2.2500000000:1
+word queues -> 1:1.8500000000:1 6:1.8500000000:1
+word list -> 1:1.5600000000:1 2:1.5600000000:1 5:1.5600000000:1
+word consists -> 1:2.2500000000:1
+word of -> 3:2.3100000000:2 1:1.1500000000:1 2:1.1500000000:1 4:1.1500000000:1 5:1.1500000000:1
+word nodes -> 1:1.8500000000:1 3:1.8500000000:1
+word where -> 1:2.2500000000:1
+word each -> 1:1.1500000000:1 2:1.1500000000:1 4:1.1500000000:1 5:1.1500000000:1 6:1.1500000000:1
+word node -> 1:3.1200000000:2 3:1.5600000000:1 4:1.5600000000:1
+word contains -> 1:2.2500000000:1
+word pointer -> 1:2.2500000000:1
+word to -> 5:3.0000000000:3 2:2.0000000000:2 3:2.0000000000:2 4:2.0000000000:2 1:1.0000000000:1 6:1.0000000000:1
+word the -> 4:6.6800000000:5 5:4.0100000000:3 1:2.6700000000:2 2:1.3400000000:1
+word next -> 1:2.2500000000:1
+word stack -> 1:2.2500000000:1
+word follows -> 1:2.2500000000:1
+word last -> 1:2.2500000000:1
+word first -> 1:2.2500000000:1
+word out -> 1:2.2500000000:1
+word principle -> 1:2.2500000000:1
+word supports -> 1:1.8500000000:1 4:1.8500000000:1
+word push -> 1:2.2500000000:1
+word pop -> 1:2.2500000000:1
+word for -> 2:2.6700000000:2 5:2.6700000000:2 1:1.3400000000:1 3:1.3400000000:1
+word search -> 3:3.0000000000:3 5:3.0000000000:3 6:3.0000000000:3 2:2.0000000000:2 1:1.0000000000:1 4:1.0000000000:1
+word history -> 1:2.2500000000:1
+word undo -> 1:2.2500000000:1
+word features -> 1:2.2500000000:1
+word hash -> 2:11.0800000000:6 6:1.8500000000:1
+word table -> 2:4.5100000000:2
+word is -> 4:4.6800000000:3 2:1.5600000000:1 3:1.5600000000:1
+word maps -> 2:2.2500000000:1
+word keys -> 2:1.8500000000:1 4:1.8500000000:1
+word values -> 2:2.2500000000:1
+word highly -> 2:2.2500000000:1
+word efficient -> 2:1.8500000000:1 6:1.8500000000:1
+word lookup -> 2:4.5100000000:2
+word an -> 2:3.6900000000:2 5:1.8500000000:1
+word inverted -> 5:3.6900000000:2 2:1.8500000000:1
+word index -> 2:3.6900000000:2 5:3.6900000000:2
+word uses -> 5:3.6900000000:2 2:1.8500000000:1
+word function -> 2:2.2500000000:1
+word compute -> 2:2.2500000000:1
+word array -> 2:1.5600000000:1 4:1.5600000000:1 6:1.5600000000:1
+word from -> 2:2.2500000000:1
+word word -> 2:3.6900000000:2 5:3.6900000000:2
+word when -> 2:2.2500000000:1
+word two -> 2:2.2500000000:1
+word different -> 2:2.2500000000:1
+word words -> 2:1.8500000000:1 3:1.8500000000:1
+word produce -> 2:2.2500000000:1
+word same -> 2:2.2500000000:1
+word value -> 2:2.2500000000:1
+word collision -> 2:4.5100000000:2
+word occurs -> 2:2.2500000000:1
+word handling -> 2:2.2500000000:1
+word using -> 2:1.8500000000:1 4:1.8500000000:1
+word separate -> 2:2.2500000000:1
+word chaining -> 2:2.2500000000:1
+word entries -> 2:2.2500000000:1
+word at -> 4:3.1200000000:2 2:1.5600000000:1 6:1.5600000000:1
+word bucket -> 2:2.2500000000:1
+word tables -> 2:1.8500000000:1 6:1.8500000000:1
+word provide -> 2:1.8500000000:1 3:1.8500000000:1
+word fast -> 3:3.6900000000:2 2:1.8500000000:1
+word average -> 2:2.2500000000:1
+word time -> 2:1.8500000000:1 4:1.8500000000:1
+word complexity -> 2:2.2500000000:1
+word mini -> 2:1.8500000000:1 5:1.8500000000:1
+word engine -> 2:1.5600000000:1 3:1.5600000000:1 5:1.5600000000:1
+word trees -> 3:4.5100000000:2
+word hierarchical -> 3:2.2500000000:1
+word composed -> 3:2.2500000000:1
+word root -> 3:1.8500000000:1 4:1.8500000000:1
+word child -> 3:2.2500000000:1
+word binary -> 3:4.6800000000:3 4:1.5600000000:1 6:1.5600000000:1
+word tree -> 3:5.5400000000:3 4:1.8500000000:1
+word maintains -> 3:2.2500000000:1
+word sorted -> 3:1.8500000000:1 6:1.8500000000:1
+word order -> 3:1.8500000000:1 6:1.8500000000:1
+word allow -> 3:2.2500000000:1
+word traversal -> 3:4.5100000000:2
+word trie -> 3:4.5100000000:2
+word also -> 3:2.2500000000:1
+word called -> 3:2.2500000000:1
+word prefix -> 3:4.5100000000:2
+word specialized -> 3:2.2500000000:1
+word used -> 3:2.2500000000:1
+word storing -> 3:2.2500000000:1
+word vocabulary -> 3:2.2500000000:1
+word strings -> 3:2.2500000000:1
+word locates -> 3:2.2500000000:1
+word all -> 3:2.2500000000:1
+word indexed -> 3:2.2500000000:1
+word sharing -> 3:2.2500000000:1
+word autocomplete -> 3:2.2500000000:1
+word suggestions -> 3:2.2500000000:1
+word tries -> 3:1.8500000000:1 6:1.8500000000:1
+word essential -> 3:2.2500000000:1
+word non -> 3:2.2500000000:1
+word information -> 3:1.8500000000:1 5:1.8500000000:1
+word retrieval -> 3:1.8500000000:1 5:1.8500000000:1
+word systems -> 3:2.2500000000:1
+word heap -> 4:9.2400000000:5 6:1.8500000000:1
+word complete -> 4:2.2500000000:1
+word satisfies -> 4:2.2500000000:1
+word property -> 4:2.2500000000:1
+word max -> 4:9.0100000000:4
+word key -> 4:2.2500000000:1
+word parent -> 4:2.2500000000:1
+word greater -> 4:2.2500000000:1
+word than -> 4:2.2500000000:1
+word or -> 5:3.6900000000:2 4:1.8500000000:1
+word equal -> 4:2.2500000000:1
+word its -> 4:2.2500000000:1
+word children -> 4:2.2500000000:1
+word placing -> 4:2.2500000000:1
+word maximum -> 4:2.2500000000:1
+word element -> 4:2.2500000000:1
+word commonly -> 4:2.2500000000:1
+word implemented -> 4:2.2500000000:1
+word dynamic -> 4:2.2500000000:1
+word insert -> 4:2.2500000000:1
+word extract -> 4:4.5100000000:2
+word logarithmic -> 4:2.2500000000:1
+word engines -> 4:2.2500000000:1
+word use -> 4:2.2500000000:1
+word priority -> 4:1.8500000000:1 6:1.8500000000:1
+word queue -> 4:2.2500000000:1
+word organize -> 4:2.2500000000:1
+word documents -> 5:3.6900000000:2 4:1.8500000000:1
+word by -> 4:2.2500000000:1
+word their -> 4:2.2500000000:1
+word relevance -> 4:1.8500000000:1 5:1.8500000000:1
+word score -> 4:1.8500000000:1 5:1.8500000000:1
+word top -> 4:2.2500000000:1
+word ranked -> 4:1.8500000000:1 6:1.8500000000:1
+word results -> 4:1.8500000000:1 6:1.8500000000:1
+word system -> 5:2.2500000000:1
+word indexes -> 5:2.2500000000:1
+word collection -> 5:2.2500000000:1
+word local -> 5:2.2500000000:1
+word text -> 5:5.5400000000:3 6:1.8500000000:1
+word before -> 5:2.2500000000:1
+word building -> 5:2.2500000000:1
+word processor -> 5:2.2500000000:1
+word performs -> 5:2.2500000000:1
+word normalization -> 5:2.2500000000:1
+word tokenization -> 5:2.2500000000:1
+word points -> 5:2.2500000000:1
+word posting -> 5:2.2500000000:1
+word records -> 5:2.2500000000:1
+word document -> 5:4.5100000000:2
+word identifiers -> 5:2.2500000000:1
+word term -> 5:4.5100000000:2
+word frequency -> 5:6.7600000000:3
+word positions -> 5:2.2500000000:1
+word boolean -> 5:2.2500000000:1
+word set -> 5:4.5100000000:2
+word intersection -> 5:2.2500000000:1
+word queries -> 5:4.5100000000:2
+word union -> 5:2.2500000000:1
+word while -> 5:2.2500000000:1
+word phrase -> 5:2.2500000000:1
+word positional -> 5:2.2500000000:1
+word matching -> 5:4.5100000000:2
+word find -> 5:2.2500000000:1
+word exact -> 5:2.2500000000:1
+word phrases -> 5:2.2500000000:1
+word ranking -> 5:2.2500000000:1
+word combines -> 5:2.2500000000:1
+word inverse -> 5:2.2500000000:1
+word sorting -> 6:2.2500000000:1
+word algorithms -> 6:4.5100000000:2
+word core -> 6:2.2500000000:1
+word topics -> 6:2.2500000000:1
+word university -> 6:2.2500000000:1
+word course -> 6:2.2500000000:1
+word scans -> 6:2.2500000000:1
+word elements -> 6:2.2500000000:1
+word sequentially -> 6:2.2500000000:1
+word whereas -> 6:2.2500000000:1
+word divides -> 6:2.2500000000:1
+word half -> 6:2.2500000000:1
+word step -> 6:2.2500000000:1
+word indexing -> 6:2.2500000000:1
+word like -> 6:2.2500000000:1
+word outperform -> 6:2.2500000000:1
+word scanning -> 6:2.2500000000:1
+word on -> 6:4.5100000000:2
+word large -> 6:2.2500000000:1
+word collections -> 6:2.2500000000:1
+word sort -> 6:2.2500000000:1
+word rely -> 6:2.2500000000:1
+word heapify -> 6:4.5100000000:2
+word up -> 6:2.2500000000:1
+word down -> 6:2.2500000000:1
+word maintain -> 6:2.2500000000:1
+word among -> 6:2.2500000000:1
+and data a -> 3:12.0100000000:11 1:11.6800000000:10 2:9.3400000000:9 6:3.3400000000:3
+or data structures are -> 1:11.3600000000:8 3:10.2500000000:7 6:6.0200000000:4 2:1.3400000000:1
+and structures software -> 1:5.3700000000:3
+or structures in concept -> 1:8.3700000000:6 3:5.1200000000:4 6:5.1200000000:4 2:2.0000000000:2 4:2.0000000000:2 5:1.0000000000:1
+and are that -> 1:2.9000000000:2
+or are engineering science -> 1:6.0700000000:3 3:3.1200000000:2 6:1.5600000000:1
+and a can -> 1:7.2500000000:6
+or a so engineering -> 1:9.5100000000:7 2:8.0000000000:8 3:8.0000000000:8 4:7.0000000000:7 5:2.0000000000:2 6:2.0000000000:2
+and fundamental arrays -> 1:4.5100000000:2
+or fundamental insertion stores -> 1:5.9500000000:3 2:1.8500000000:1 3:1.8500000000:1
+and concept of -> 1:3.4100000000:2
+or concept performed that -> 1:5.8400000000:3 2:1.3400000000:1 4:1.3400000000:1 5:1.3400000000:1
+and in to -> 1:4.0000000000:4 2:4.0000000000:4 3:4.0000000000:4 4:4.0000000000:4 5:4.0000000000:4 6:3.0000000000:3
+or in arrays as -> 1:7.1000000000:5 4:3.8500000000:3 2:2.0000000000:2 3:2.0000000000:2 6:2.0000000000:2 5:1.0000000000:1
+and computer out -> 1:4.5100000000:2
+or computer list searching -> 1:5.6600000000:3 6:1.8500000000:1 2:1.5600000000:1 5:1.5600000000:1
+and science history -> 1:4.5100000000:2
+or science each performed -> 1:5.6600000000:3 2:1.1500000000:1 4:1.1500000000:1 5:1.1500000000:1 6:1.1500000000:1
+and and keys -> 4:5.3100000000:4
+or and the linear -> 1:13.4700000000:11 4:10.1400000000:8 5:9.7800000000:8 6:7.7400000000:6 3:5.0200000000:4 2:1.3400000000:1
+and software index ->
+or software first linked -> 1:8.2000000000:4 2:1.8500000000:1
+and engineering when ->
+or engineering pop queues -> 1:6.3500000000:3 6:1.8500000000:1
+and structure collision -> 2:6.0700000000:3
+or structure features of -> 1:4.9700000000:3 3:3.8700000000:3 2:2.7100000000:2 4:1.1500000000:1 5:1.1500000000:1
+and organizes at ->
+or organizes keys each -> 1:3.4100000000:2 2:3.0000000000:2 4:3.0000000000:2 5:1.1500000000:1 6:1.1500000000:1
+and stores complexity -> 2:4.1000000000:2
+or stores an pointer -> 2:5.5400000000:3 1:4.1000000000:2 5:1.8500000000:1
+and memory child ->
+or memory compute next -> 1:4.5100000000:2 2:2.2500000000:1
+and so traversal ->
+or so two last -> 1:4.5100000000:2 2:2.2500000000:1
+and that storing ->
+or that value principle -> 1:3.5900000000:2 2:3.5900000000:2 4:1.3400000000:1 5:1.3400000000:1
+and operations autocomplete ->
+or operations separate pop -> 1:5.9500000000:3 2:2.2500000000:1 4:1.8500000000:1
+and such systems ->
+or such tables history -> 1:4.5100000000:2 2:1.8500000000:1 6:1.8500000000:1
+and as parent -> 4:4.1000000000:2
+or as complexity hash -> 2:13.3400000000:7 1:1.8500000000:1 4:1.8500000000:1 6:1.8500000000:1
+and insertion placing ->
+or insertion composed maps -> 3:4.1000000000:2 2:2.2500000000:1 1:1.8500000000:1
+and deletion extract ->
+or deletion maintains highly -> 1:2.2500000000:1 2:2.2500000000:1 3:2.2500000000:1
+and searching documents ->
+or searching trie an -> 3:4.5100000000:2 2:3.6900000000:2 1:1.8500000000:1 5:1.8500000000:1 6:1.8500000000:1
+and can results ->
+or can used uses -> 5:3.6900000000:2 1:2.2500000000:1 3:2.2500000000:1 2:1.8500000000:1
+and be building ->
+or be all array -> 1:2.2500000000:1 3:2.2500000000:1 2:1.5600000000:1 4:1.5600000000:1 6:1.5600000000:1
+and performed records ->
+or performed tries when -> 1:2.2500000000:1 2:2.2500000000:1 3:1.8500000000:1 6:1.8500000000:1
+and efficiently set ->
+or efficiently systems words -> 3:4.1000000000:2 1:2.2500000000:1 2:1.8500000000:1
+and common matching ->
+or common max value -> 4:9.0100000000:4 2:2.2500000000:1 1:1.8500000000:1 3:1.8500000000:1
+and linear sorting -> 6:5.3700000000:3
+or linear or handling -> 5:3.6900000000:2 6:3.1200000000:2 2:2.2500000000:1 4:1.8500000000:1 1:1.5600000000:1 3:1.5600000000:1
+and include elements ->
+or include maximum chaining -> 1:2.2500000000:1 2:2.2500000000:1 4:2.2500000000:1
+and arrays like ->
+or arrays insert bucket -> 1:2.2500000000:1 2:2.2500000000:1 4:2.2500000000:1
+and linked rely ->
+or linked priority fast -> 1:3.6900000000:2 2:3.6900000000:2 3:3.6900000000:2 4:1.8500000000:1 6:1.8500000000:1
+and lists structures -> 1:5.3700000000:3
+or lists their complexity -> 1:2.2500000000:1 2:2.2500000000:1 4:2.2500000000:1
+and stacks science -> 1:4.5100000000:2
+or stacks results trees -> 3:4.5100000000:2 1:2.2500000000:1 4:1.8500000000:1 6:1.8500000000:1
+and queues memory -> 1:4.1000000000:2
+or queues text root -> 5:5.5400000000:3 6:3.6900000000:2 1:1.8500000000:1 3:1.8500000000:1 4:1.8500000000:1
+and list deletion -> 1:3.8100000000:2
+or list normalization tree -> 3:5.5400000000:3 5:3.8100000000:2 4:1.8500000000:1 1:1.5600000000:1 2:1.5600000000:1
+and consists linear -> 1:3.8100000000:2
+or consists document order -> 5:4.5100000000:2 1:2.2500000000:1 3:1.8500000000:1 6:1.8500000000:1
+and of list -> 1:2.7100000000:2 2:2.7100000000:2 5:2.7100000000:2
+or of boolean trie -> 3:6.8100000000:4 5:3.4100000000:2 1:1.1500000000:1 2:1.1500000000:1 4:1.1500000000:1
+and nodes contains -> 1:4.1000000000:2
+or nodes while prefix -> 3:6.3500000000:3 5:2.2500000000:1 1:1.8500000000:1
+and where last -> 1:4.5100000000:2
+or where exact storing -> 1:2.2500000000:1 3:2.2500000000:1 5:2.2500000000:1
+and each for -> 2:3.8300000000:3 5:3.8300000000:3 1:2.4900000000:2
+or each sorting locates -> 6:3.4100000000:2 3:2.2500000000:1 1:1.1500000000:1 2:1.1500000000:1 4:1.1500000000:1 5:1.1500000000:1
+and node is -> 4:6.2400000000:4 3:3.1200000000:2
+or node course sharing -> 3:3.8100000000:2 1:3.1200000000:2 6:2.2500000000:1 4:1.5600000000:1
+and contains an ->
+or contains divides tries -> 6:4.1000000000:2 1:2.2500000000:1 3:1.8500000000:1
+and pointer from ->
+or pointer outperform information -> 1:2.2500000000:1 6:2.2500000000:1 3:1.8500000000:1 5:1.8500000000:1
+and to same -> 2:4.2500000000:3
+or to sort heap -> 4:11.2400000000:7 6:5.1000000000:3 5:3.0000000000:3 2:2.0000000000:2 3:2.0000000000:2 1:1.0000000000:1
+and the chaining -> 2:3.5900000000:2
+or the maintain property -> 4:8.9400000000:6 5:4.0100000000:3 1:2.6700000000:2 6:2.2500000000:1 2:1.3400000000:1
+and next average ->
+or next a parent -> 4:9.2500000000:8 2:8.0000000000:8 3:8.0000000000:8 1:7.2500000000:6 5:2.0000000000:2 6:2.0000000000:2
+and stack composed ->
+or stack science or -> 1:4.5100000000:2 5:3.6900000000:2 4:1.8500000000:1
+and follows order ->
+or follows organizes children -> 1:4.5100000000:2 4:2.2500000000:1
+and last specialized ->
+or last operations element -> 1:5.9500000000:3 4:4.1000000000:2
+and first indexed ->
+or first searching dynamic -> 1:4.1000000000:2 4:2.2500000000:1 6:1.8500000000:1
+and out information ->
+or out common logarithmic -> 1:4.1000000000:2 4:2.2500000000:1 3:1.8500000000:1
+and principle max ->
+or principle lists priority -> 1:4.5100000000:2 4:1.8500000000:1 6:1.8500000000:1
+and supports its -> 4:4.1000000000:2
+or supports of documents -> 4:4.8500000000:3 5:4.8500000000:3 1:3.0000000000:2 3:2.3100000000:2 2:1.1500000000:1
+and push dynamic ->
+or push contains relevance -> 1:4.5100000000:2 4:1.8500000000:1 5:1.8500000000:1
+and pop queue ->
+or pop stack ranked -> 1:4.5100000000:2 4:1.8500000000:1 6:1.8500000000:1
+and for top ->
+or for principle indexes -> 5:4.9300000000:3 1:3.5900000000:2 2:2.6700000000:2 3:1.3400000000:1
+and search text -> 5:8.5400000000:6 6:4.8500000000:4
+or search search text -> 5:11.5400000000:9 6:7.8500000000:7 3:6.0000000000:6 2:4.0000000000:4 1:2.0000000000:2 4:2.0000000000:2
+and history points ->
+or history table processor -> 2:4.5100000000:2 1:2.2500000000:1 5:2.2500000000:1
+and undo positions ->
+or undo highly tokenization -> 1:2.2500000000:1 2:2.2500000000:1 5:2.2500000000:1
+and features phrase ->
+or features index records -> 5:5.9500000000:3 2:3.6900000000:2 1:2.2500000000:1
+and hash combines ->
+or hash from term -> 2:13.3400000000:7 5:4.5100000000:2 6:1.8500000000:1
+and table course ->
+or table words boolean -> 2:6.3500000000:3 5:2.2500000000:1 3:1.8500000000:1
+and is step ->
+or is occurs queries -> 4:4.6800000000:3 5:4.5100000000:2 2:3.8100000000:2 3:1.5600000000:1
+and maps collections ->
+or maps entries phrase -> 2:4.5100000000:2 5:2.2500000000:1
+and keys among ->
+or keys fast find -> 2:3.6900000000:2 3:3.6900000000:2 5:2.2500000000:1 4:1.8500000000:1
+and values in -> 2:4.2500000000:3
+or values engine ranking -> 2:3.8100000000:2 5:3.8100000000:2 3:1.5600000000:1
+and highly organizes ->
+or highly child sorting -> 2:2.2500000000:1 3:2.2500000000:1 6:2.2500000000:1
+and efficient as ->
+or efficient order topics -> 6:5.9500000000:3 2:1.8500000000:1 3:1.8500000000:1
+and lookup efficiently ->
+or lookup called scans -> 2:4.5100000000:2 3:2.2500000000:1 6:2.2500000000:1
+and an stacks ->
+or an vocabulary whereas -> 2:3.6900000000:2 3:2.2500000000:1 6:2.2500000000:1 5:1.8500000000:1
+and inverted each -> 5:4.8500000000:3 2:3.0000000000:2
+or inverted sharing step -> 5:3.6900000000:2 3:2.2500000000:1 6:2.2500000000:1 2:1.8500000000:1
+and index stack ->
+or index non outperform -> 2:3.6900000000:2 5:3.6900000000:2 3:2.2500000000:1 6:2.2500000000:1
+and uses push ->
+or uses complete large -> 5:3.6900000000:2 4:2.2500000000:1 6:2.2500000000:1 2:1.8500000000:1
+and function hash -> 2:13.3400000000:7
+or function parent rely -> 2:2.2500000000:1 4:2.2500000000:1 6:2.2500000000:1
+and compute efficient -> 2:4.1000000000:2
+or compute its down -> 2:2.2500000000:1 4:2.2500000000:1 6:2.2500000000:1
+and array compute -> 2:3.8100000000:2
+or array commonly data -> 1:6.6800000000:5 3:4.0100000000:3 4:3.8100000000:2 2:2.9000000000:2 6:2.9000000000:2
+and from words -> 2:4.1000000000:2
+or from logarithmic a -> 2:10.2500000000:9 4:9.2500000000:8 3:8.0000000000:8 1:5.0000000000:5 5:2.0000000000:2 6:2.0000000000:2
+and word using -> 2:5.5400000000:3
+or word organize in -> 2:5.6900000000:4 5:4.6900000000:3 4:4.2500000000:3 1:3.0000000000:3 3:2.0000000000:2 6:2.0000000000:2
+and when provide -> 2:4.1000000000:2
+or when score and -> 1:9.2300000000:8 5:7.6200000000:6 4:5.3100000000:4 6:4.6200000000:4 3:3.4600000000:3 2:2.2500000000:1
+and two trees ->
+or two indexes structure -> 2:3.8100000000:2 5:2.2500000000:1 1:1.5600000000:1 3:1.5600000000:1
+and different maintains ->
+or different building memory -> 1:2.2500000000:1 2:2.2500000000:1 5:2.2500000000:1
+and words called -> 3:4.1000000000:2
+or words points operations -> 1:3.6900000000:2 5:2.2500000000:1 2:1.8500000000:1 3:1.8500000000:1 4:1.8500000000:1
+and produce locates ->
+or produce term insertion -> 5:4.5100000000:2 2:2.2500000000:1 1:1.8500000000:1 3:1.8500000000:1
+and same essential ->
+or same intersection can -> 1:2.2500000000:1 2:2.2500000000:1 5:2.2500000000:1
+and value satisfies ->
+or value positional efficiently -> 1:2.2500000000:1 2:2.2500000000:1 5:2.2500000000:1
+and collision or ->
+or collision ranking include -> 2:4.5100000000:2 1:2.2500000000:1 5:2.2500000000:1
+and occurs commonly ->
+or occurs core lists -> 1:2.2500000000:1 2:2.2500000000:1 6:2.2500000000:1
+and handling use ->
+or handling elements list -> 2:3.8100000000:2 6:2.2500000000:1 1:1.5600000000:1 5:1.5600000000:1
+and using relevance -> 4:3.6900000000:2
+or using step nodes -> 6:2.2500000000:1 1:1.8500000000:1 2:1.8500000000:1 3:1.8500000000:1 4:1.8500000000:1
+and separate collection ->
+or separate on node -> 6:4.5100000000:2 1:3.1200000000:2 2:2.2500000000:1 3:1.5600000000:1 4:1.5600000000:1
+and chaining normalization ->
+or chaining heapify to -> 6:5.5100000000:3 2:4.2500000000:3 5:3.0000000000:3 3:2.0000000000:2 4:2.0000000000:2 1:1.0000000000:1
+and entries term ->
+or entries data stack -> 1:8.9400000000:6 3:4.0100000000:3 2:3.5900000000:2 6:1.3400000000:1
+and at union ->
+or at concept first -> 1:4.5100000000:2 4:3.1200000000:2 2:1.5600000000:1 6:1.5600000000:1
+and bucket phrases ->
+or bucket software supports -> 1:4.1000000000:2 2:2.2500000000:1 4:1.8500000000:1
+and tables topics -> 6:4.1000000000:2
+or tables memory for -> 2:4.5200000000:3 1:3.5900000000:2 5:2.6700000000:2 6:1.8500000000:1 3:1.3400000000:1
+and provide divides ->
+or provide as undo -> 1:4.1000000000:2 2:1.8500000000:1 3:1.8500000000:1 4:1.8500000000:1
+and fast on ->
+or fast be table -> 2:6.3500000000:3 3:3.6900000000:2 1:2.2500000000:1
+and average down ->
+or average include keys -> 2:4.1000000000:2 1:2.2500000000:1 4:1.8500000000:1
+and time fundamental ->
+or time queues efficient -> 2:3.6900000000:2 6:3.6900000000:2 1:1.8500000000:1 4:1.8500000000:1
+and complexity engineering ->
+or complexity where inverted -> 2:4.1000000000:2 5:3.6900000000:2 1:2.2500000000:1
+and mini operations ->
+or mini to function -> 2:6.1000000000:4 5:4.8500000000:4 3:2.0000000000:2 4:2.0000000000:2 1:1.0000000000:1 6:1.0000000000:1
+and engine be ->
+or engine last from -> 2:3.8100000000:2 1:2.2500000000:1 3:1.5600000000:1 5:1.5600000000:1
+and trees linked ->
+or trees push two -> 3:4.5100000000:2 1:2.2500000000:1 2:2.2500000000:1
+and hierarchical nodes -> 3:4.1000000000:2
+or hierarchical undo produce -> 1:2.2500000000:1 2:2.2500000000:1 3:2.2500000000:1
+and composed the ->
+or composed maps collision -> 2:6.7600000000:3 3:2.2500000000:1
+and root principle ->
+or root lookup using -> 2:6.3500000000:3 4:3.6900000000:2 3:1.8500000000:1
+and child undo ->
+or child function entries -> 2:4.5100000000:2 3:2.2500000000:1
+and binary values ->
+or binary when tables -> 3:4.6800000000:3 2:4.1000000000:2 6:3.4100000000:2 4:1.5600000000:1
+and tree uses ->
+or tree same average -> 3:5.5400000000:3 2:4.5100000000:2 4:1.8500000000:1
+and maintains two ->
+or maintains using mini -> 2:3.6900000000:2 3:2.2500000000:1 4:1.8500000000:1 5:1.8500000000:1
+and sorted occurs ->
+or sorted bucket hierarchical -> 3:4.1000000000:2 2:2.2500000000:1 6:1.8500000000:1
+and order bucket ->
+or order time child -> 3:4.1000000000:2 2:1.8500000000:1 4:1.8500000000:1 6:1.8500000000:1
+and allow mini ->
+or allow hierarchical maintains -> 3:6.7600000000:3
+and traversal binary -> 3:9.1800000000:5
+or traversal tree allow -> 3:12.3000000000:6 4:1.8500000000:1
+and trie trie -> 3:9.0100000000:4
+or trie traversal also -> 3:11.2600000000:5
+and also vocabulary -> 3:4.5100000000:2
+or also specialized specialized -> 3:6.7600000000:3
+and called suggestions -> 3:4.5100000000:2
+or called locates vocabulary -> 3:6.7600000000:3
+and prefix heap ->
+or prefix suggestions all -> 3:9.0100000000:4
+and specialized greater ->
+or specialized retrieval autocomplete -> 3:6.3500000000:3 5:1.8500000000:1
+and used maximum ->
+or used property essential -> 3:4.5100000000:2 4:2.2500000000:1
+and storing logarithmic ->
+or storing than retrieval -> 3:4.1000000000:2 4:2.2500000000:1 5:1.8500000000:1
+and vocabulary by ->
+or vocabulary placing complete -> 4:4.5100000000:2 3:2.2500000000:1
+and strings system ->
+or strings dynamic max -> 4:11.2600000000:5 3:2.2500000000:1
+and locates processor ->
+or locates use greater -> 4:4.5100000000:2 3:2.2500000000:1
+and all document ->
+or all by equal -> 4:4.5100000000:2 3:2.2500000000:1
+and indexed intersection ->
+or indexed ranked placing -> 4:4.1000000000:2 3:2.2500000000:1 6:1.8500000000:1
+and sharing find ->
+or sharing local commonly -> 3:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and autocomplete algorithms ->
+or autocomplete performs insert -> 3:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and suggestions sequentially ->
+or suggestions records engines -> 3:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and tries outperform -> 6:4.1000000000:2
+or tries positions queue -> 4:2.2500000000:1 5:2.2500000000:1 3:1.8500000000:1 6:1.8500000000:1
+and essential heapify ->
+or essential union by -> 3:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and non are -> 3:5.3700000000:3
+or non find score -> 5:4.1000000000:2 3:2.2500000000:1 4:1.8500000000:1
+and information and -> 5:7.6200000000:6 3:5.3100000000:4
+or information inverse results -> 5:4.1000000000:2 3:1.8500000000:1 4:1.8500000000:1 6:1.8500000000:1
+and retrieval so ->
+or retrieval university collection -> 5:4.1000000000:2 6:2.2500000000:1 3:1.8500000000:1
+and systems searching ->
+or systems whereas before -> 3:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and heap include ->
+or heap like performs -> 4:9.2400000000:5 6:4.1000000000:2 5:2.2500000000:1
+and complete consists ->
+or complete collections points -> 4:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and satisfies pointer ->
+or satisfies down document -> 5:4.5100000000:2 4:2.2500000000:1 6:2.2500000000:1
+and property first ->
+or property are frequency -> 5:6.7600000000:3 3:3.1200000000:2 4:2.2500000000:1 1:1.5600000000:1 6:1.5600000000:1
+and max search -> 4:10.0100000000:5
+or max computer set -> 4:9.0100000000:4 5:4.5100000000:2 1:2.2500000000:1
+and key maps ->
+or key structure union -> 4:2.2500000000:1 5:2.2500000000:1 1:1.5600000000:1 2:1.5600000000:1 3:1.5600000000:1
+and parent inverted ->
+or parent that positional -> 4:3.5900000000:2 5:3.5900000000:2 1:1.3400000000:1 2:1.3400000000:1
+and greater word ->
+or greater deletion exact -> 1:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and than value ->
+or than efficiently combines -> 1:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and or entries ->
+or or linked algorithms -> 6:4.5100000000:2 1:3.6900000000:2 5:3.6900000000:2 2:1.8500000000:1 4:1.8500000000:1
+and equal time -> 4:4.1000000000:2
+or equal consists university -> 1:2.2500000000:1 4:2.2500000000:1 6:2.2500000000:1
+and its root -> 4:4.1000000000:2
+or its node elements -> 4:3.8100000000:2 1:3.1200000000:2 6:2.2500000000:1 3:1.5600000000:1
+and children allow ->
+or children next divides -> 1:2.2500000000:1 4:2.2500000000:1 6:2.2500000000:1
+and placing used ->
+or placing out indexing -> 1:2.2500000000:1 4:2.2500000000:1 6:2.2500000000:1
+and maximum sharing ->
+or maximum for scanning -> 2:2.6700000000:2 5:2.6700000000:2 4:2.2500000000:1 6:2.2500000000:1 1:1.3400000000:1 3:1.3400000000:1
+and element retrieval ->
+or element hash collections -> 2:11.0800000000:6 6:4.1000000000:2 4:2.2500000000:1
+and commonly key -> 4:4.5100000000:2
+or commonly values heapify -> 6:4.5100000000:2 2:2.2500000000:1 4:2.2500000000:1
+and implemented children -> 4:4.5100000000:2
+or implemented inverted maintain -> 5:3.6900000000:2 4:2.2500000000:1 6:2.2500000000:1 2:1.8500000000:1
+and dynamic insert -> 4:4.5100000000:2
+or dynamic array structures -> 6:4.6800000000:3 4:3.8100000000:2 1:3.1200000000:2 3:3.1200000000:2 2:1.5600000000:1
+and insert organize -> 4:4.5100000000:2
+or insert different fundamental -> 1:2.2500000000:1 2:2.2500000000:1 4:2.2500000000:1
+and extract ranked -> 4:6.3500000000:3
+or extract collision computer -> 2:4.5100000000:2 4:4.5100000000:2 1:2.2500000000:1
+and logarithmic before ->
+or logarithmic chaining software -> 1:2.2500000000:1 2:2.2500000000:1 4:2.2500000000:1
+and engines posting ->
+or engines provide organizes -> 1:2.2500000000:1 4:2.2500000000:1 2:1.8500000000:1 3:1.8500000000:1
+and use boolean ->
+or use mini so -> 1:2.2500000000:1 4:2.2500000000:1 2:1.8500000000:1 5:1.8500000000:1
+and priority positional ->
+or priority root such -> 4:3.6900000000:2 1:2.2500000000:1 3:1.8500000000:1 6:1.8500000000:1
+and queue inverse ->
+or queue sorted deletion -> 1:2.2500000000:1 4:2.2500000000:1 3:1.8500000000:1 6:1.8500000000:1
+and organize scans ->
+or organize also be -> 1:2.2500000000:1 3:2.2500000000:1 4:2.2500000000:1
+and documents indexing ->
+or documents storing common -> 3:4.1000000000:2 5:3.6900000000:2 1:1.8500000000:1 4:1.8500000000:1
+and by sort ->
+or by indexed arrays -> 1:2.2500000000:1 3:2.2500000000:1 4:2.2500000000:1
+and their data ->
+or their essential stacks -> 1:2.2500000000:1 3:2.2500000000:1 4:2.2500000000:1
+and relevance computer ->
+or relevance heap consists -> 4:11.0800000000:6 1:2.2500000000:1 5:1.8500000000:1 6:1.8500000000:1
+and score stores ->
+or score key where -> 4:4.1000000000:2 1:2.2500000000:1 5:1.8500000000:1
+and top insertion ->
+or top equal contains -> 4:4.5100000000:2 1:2.2500000000:1
+and ranked common ->
+or ranked element the -> 4:10.7800000000:7 5:4.0100000000:3 1:2.6700000000:2 6:1.8500000000:1 2:1.3400000000:1
+and results queues -> 6:3.6900000000:2
+or results extract follows -> 4:6.3500000000:3 1:2.2500000000:1 6:1.8500000000:1
+and system node ->
+or system queue out -> 1:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and indexes follows ->
+or indexes relevance push -> 5:4.1000000000:2 1:2.2500000000:1 4:1.8500000000:1
+and collection pop ->
+or collection system search -> 5:7.5100000000:5 3:3.0000000000:3 6:3.0000000000:3 2:2.0000000000:2 1:1.0000000000:1 4:1.0000000000:1
+and local table ->
+or local before features -> 5:4.5100000000:2 1:2.2500000000:1
+and text lookup ->
+or text tokenization is -> 5:7.7900000000:4 4:4.6800000000:3 6:1.8500000000:1 2:1.5600000000:1 3:1.5600000000:1
+and before array ->
+or before identifiers values -> 5:4.5100000000:2 2:2.2500000000:1
+and building produce ->
+or building set lookup -> 5:6.7600000000:3 2:4.5100000000:2
+and processor separate ->
+or processor phrase index -> 5:8.2000000000:4 2:3.6900000000:2
+and performs fast ->
+or performs phrases compute -> 5:4.5100000000:2 2:2.2500000000:1
+and normalization hierarchical ->
+or normalization algorithms word -> 5:5.9500000000:3 6:4.5100000000:2 2:3.6900000000:2
+and tokenization sorted ->
+or tokenization scans different -> 2:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and points prefix ->
+or points half same -> 2:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and posting all ->
+or posting scanning occurs -> 2:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and records non ->
+or records rely separate -> 2:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and document property ->
+or document among at -> 5:4.5100000000:2 6:3.8100000000:2 4:3.1200000000:2 2:1.5600000000:1
+and identifiers equal ->
+or identifiers fundamental provide -> 1:2.2500000000:1 5:2.2500000000:1 2:1.8500000000:1 3:1.8500000000:1
+and term implemented ->
+or term and time -> 5:10.2800000000:7 1:9.2300000000:8 4:5.3100000000:4 6:4.6200000000:4 3:3.4600000000:3 2:1.8500000000:1
+and frequency priority ->
+or frequency stores engine -> 5:8.3200000000:4 2:3.4100000000:2 1:1.8500000000:1 3:1.5600000000:1
+and positions score -> 5:4.1000000000:2
+or positions such composed -> 1:2.2500000000:1 3:2.2500000000:1 5:2.2500000000:1
+and boolean local -> 5:4.5100000000:2
+or boolean can binary -> 3:4.6800000000:3 1:2.2500000000:1 5:2.2500000000:1 4:1.5600000000:1 6:1.5600000000:1
+and set tokenization -> 5:6.7600000000:3
+or set linear sorted -> 6:4.9700000000:3 5:4.5100000000:2 3:3.4100000000:2 1:1.5600000000:1
+and intersection frequency -> 5:9.0100000000:4
+or intersection stacks traversal -> 3:4.5100000000:2 1:2.2500000000:1 5:2.2500000000:1
+and queries while -> 5:6.7600000000:3
+or queries nodes called -> 5:4.5100000000:2 3:4.1000000000:2 1:1.8500000000:1
+and union ranking -> 5:4.5100000000:2
+or union pointer used -> 1:2.2500000000:1 3:2.2500000000:1 5:2.2500000000:1
+and while university ->
+or while follows strings -> 1:2.2500000000:1 3:2.2500000000:1 5:2.2500000000:1
+and phrase half ->
+or phrase supports indexed -> 3:2.2500000000:1 5:2.2500000000:1 1:1.8500000000:1 4:1.8500000000:1
+and positional large ->
+or positional history suggestions -> 1:2.2500000000:1 3:2.2500000000:1 5:2.2500000000:1
+and matching maintain ->
+or matching is non -> 4:4.6800000000:3 5:4.5100000000:2 3:3.8100000000:2 2:1.5600000000:1
+and find concept ->
+or find efficient systems -> 3:2.2500000000:1 5:2.2500000000:1 2:1.8500000000:1 6:1.8500000000:1
+and exact structure ->
+or exact uses satisfies -> 5:5.9500000000:3 4:2.2500000000:1 2:1.8500000000:1
+and phrases such ->
+or phrases word key -> 5:5.9500000000:3 2:3.6900000000:2 4:2.2500000000:1
+and ranking performed ->
+or ranking produce than -> 2:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and combines lists ->
+or combines handling its -> 2:2.2500000000:1 4:2.2500000000:1 5:2.2500000000:1
+and inverse where ->
+or inverse at maximum -> 4:5.3700000000:3 5:2.2500000000:1 2:1.5600000000:1 6:1.5600000000:1
+and sorting next ->
+or sorting average implemented -> 2:2.2500000000:1 4:2.2500000000:1 6:2.2500000000:1
+and algorithms supports ->
+or algorithms trees extract -> 3:4.5100000000:2 4:4.5100000000:2 6:4.5100000000:2
+and core features ->
+or core binary use -> 3:4.6800000000:3 4:3.8100000000:2 6:3.8100000000:2
+and topics highly ->
+or topics allow organize -> 3:2.2500000000:1 4:2.2500000000:1 6:2.2500000000:1
+and university function ->
+or university prefix their -> 3:4.5100000000:2 4:2.2500000000:1 6:2.2500000000:1
+and course different ->
+or course strings top -> 3:2.2500000000:1 4:2.2500000000:1 6:2.2500000000:1
+and scans handling ->
+or scans autocomplete system -> 3:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and elements tables -> 6:4.1000000000:2
+or elements information local -> 5:4.1000000000:2 6:2.2500000000:1 3:1.8500000000:1
+and sequentially engine ->
+or sequentially satisfies building -> 4:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and whereas tree ->
+or whereas greater normalization -> 4:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and divides also ->
+or divides children posting -> 4:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and half strings ->
+or half implemented identifiers -> 4:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and step tries -> 6:4.1000000000:2
+or step engines positions -> 4:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and indexing complete ->
+or indexing documents intersection -> 5:5.9500000000:3 6:2.2500000000:1 4:1.8500000000:1
+and like than ->
+or like top while -> 4:2.2500000000:1 5:2.2500000000:1 6:2.2500000000:1
+and outperform element ->
+or outperform collection matching -> 5:6.7600000000:3 6:2.2500000000:1
+and scanning engines ->
+or scanning processor phrases -> 5:4.5100000000:2 6:2.2500000000:1
+and on their ->
+or on posting inverse -> 5:4.5100000000:2 6:4.5100000000:2
+and large indexes ->
+or large frequency core -> 5:6.7600000000:3 6:4.5100000000:2
+and collections performs ->
+or collections queries course -> 5:4.5100000000:2 6:4.5100000000:2
+and sort identifiers ->
+or sort matching sequentially -> 5:4.5100000000:2 6:4.5100000000:2
+and rely queries ->
+or rely combines half -> 6:4.5100000000:2 5:2.2500000000:1
+and heapify exact ->
+or heapify topics like -> 6:9.0100000000:4
+and up core -> 6:4.5100000000:2
+or up sequentially on -> 6:9.0100000000:4
+and down whereas -> 6:4.5100000000:2
+or down indexing sort -> 6:6.7600000000:3
+and maintain scanning -> 6:4.5100000000:2
+or maintain large up -> 6:6.7600000000:3
+phrase data structures -> 1:19.8000000000:2 3:17.1300000000:2 6:9.4600000000:1
+phrase data structures are -> 1:16.3600000000:1
+phrase and software -> 1:16.4900000000:1
+phrase and software engineering -> 1:18.7400000000:1
+phrase data in -> 1:14.6800000000:1
+phrase data in memory -> 1:16.9400000000:1
+phrase deletion and -> 1:16.4900000000:1
+phrase deletion and searching -> 1:18.3300000000:1
+phrase data structures -> 1:19.8000000000:2 3:17.1300000000:2 6:9.4600000000:1
+phrase data structures include -> 1:17.0500000000:1
+phrase a linked -> 2:14.8500000000:1 1:13.6900000000:1
+phrase a linked list -> 2:16.4100000000:1 1:15.2500000000:1
+phrase contains data -> 1:13.9400000000:1
+phrase contains data and -> 1:23.1700000000:1
+phrase a stack -> 1:12.2500000000:1
+phrase a stack follows -> 1:14.5100000000:1
+phrase and supports -> 1:16.0800000000:1 4:10.3100000000:1
+phrase and supports push -> 1:18.3300000000:1
+phrase and undo -> 1:16.4900000000:1
+phrase and undo features -> 1:18.7400000000:1
+phrase a hash -> 2:34.0800000000:3
+phrase a hash table -> 2:33.5900000000:2
+phrase keys to -> 2:8.8500000000:1
+phrase keys to values -> 2:11.1000000000:1
+phrase inverted index -> 5:17.3900000000:2 2:10.5400000000:1
+phrase inverted index a -> 2:18.5400000000:1
+phrase to compute -> 2:9.2500000000:1
+phrase to compute an -> 2:12.9500000000:1
+phrase when two -> 2:9.5100000000:1
+phrase when two different -> 2:11.7600000000:1
+phrase a collision -> 2:17.5100000000:1
+phrase a collision occurs -> 2:19.7600000000:1
+phrase a linked -> 2:14.8500000000:1 1:13.6900000000:1
+phrase a linked list -> 2:16.4100000000:1 1:15.2500000000:1
+phrase hash tables -> 2:17.9300000000:1 6:8.6900000000:1
+phrase hash tables provide -> 2:19.7800000000:1
+phrase lookup in -> 2:16.5100000000:2
+phrase lookup in a -> 2:19.5100000000:1
+phrase trees are -> 3:17.6200000000:2
+phrase trees are hierarchical -> 3:14.8800000000:1
+phrase node and -> 3:10.0200000000:1
+phrase node and child -> 3:12.2700000000:1
+phrase sorted order -> 3:8.6900000000:1
+phrase sorted order to -> 3:10.6900000000:1
+phrase traversal a -> 3:17.5100000000:1
+phrase traversal a trie -> 3:22.0100000000:1
+phrase a specialized -> 3:15.2500000000:1
+phrase a specialized tree -> 3:20.7900000000:1
+phrase vocabulary of -> 3:9.5600000000:1
+phrase vocabulary of strings -> 3:11.8100000000:1
+phrase locates all -> 3:9.5100000000:1
+phrase locates all indexed -> 3:11.7600000000:1
+phrase provide fast -> 3:10.5400000000:1 2:8.6900000000:1
+phrase provide fast autocomplete -> 3:12.7900000000:1
+phrase essential non -> 3:9.5100000000:1
+phrase essential non linear -> 3:11.0700000000:1
+phrase a heap -> 4:21.2400000000:1
+phrase a heap is -> 4:25.9200000000:1
+phrase the heap -> 4:20.9200000000:1
+phrase the heap property -> 4:23.1700000000:1
+phrase at each -> 4:9.2700000000:1 2:7.7100000000:1 6:7.7100000000:1
+phrase at each parent -> 4:11.5300000000:1
+phrase to the -> 4:13.6800000000:1 1:8.6700000000:1
+phrase to the keys -> 4:15.5300000000:1
+phrase element at -> 4:10.3700000000:1
+phrase element at the -> 4:17.0500000000:1
+phrase implemented using -> 4:9.1000000000:1
+phrase implemented using a -> 4:16.1000000000:1
+phrase extract max -> 4:18.5200000000:1
+phrase extract max operations -> 4:20.3600000000:1
+phrase a max -> 4:31.0100000000:3
+phrase a max heap -> 4:40.2500000000:3
+phrase documents by -> 4:9.1000000000:1
+phrase documents by their -> 4:11.3500000000:1
+phrase an information -> 5:8.6900000000:1
+phrase an information retrieval -> 5:10.5400000000:1
+phrase a collection -> 5:9.2500000000:1
+phrase a collection of -> 5:10.4100000000:1
+phrase inverted index -> 5:17.3900000000:2 2:10.5400000000:1
+phrase inverted index the -> 5:16.4000000000:1
+phrase tokenization each -> 5:8.4100000000:1
+phrase tokenization each word -> 5:12.1000000000:1
+phrase a posting -> 5:9.2500000000:1
+phrase a posting list -> 5:10.8100000000:1
+phrase and word -> 5:14.4700000000:1
+phrase and word positions -> 5:16.7200000000:1
+phrase and queries -> 5:15.2800000000:1
+phrase and queries and -> 5:21.0500000000:1
+phrase phrase search -> 5:10.2500000000:1
+phrase phrase search uses -> 5:13.9500000000:1
+phrase relevance ranking -> 5:9.1000000000:1
+phrase relevance ranking combines -> 5:11.3500000000:1
+phrase to score -> 5:9.8500000000:1
+phrase to score matching -> 5:14.3500000000:1
+phrase searching and -> 6:11.4600000000:1
+phrase searching and sorting -> 6:13.7200000000:1
+phrase university data -> 6:8.5900000000:1
+phrase university data structures -> 6:11.7100000000:1
+phrase whereas binary -> 6:8.8100000000:1
+phrase whereas binary search -> 6:11.8100000000:1
+phrase at each -> 4:9.2700000000:1 2:7.7100000000:1 6:7.7100000000:1
+phrase at each step -> 6:9.9700000000:1
+phrase and tries -> 6:11.4600000000:1
+phrase and tries outperform -> 6:13.7200000000:1
+phrase heap sort -> 6:9.1000000000:1
+phrase heap sort and -> 6:13.7200000000:1
+phrase and heapify -> 6:14.1200000000:1
+phrase and heapify down -> 6:16.3700000000:1
+smart [hash] Single-Word Search -> 2:11.0800000000:6 6:1.8500000000:1
+smart [HASH] Single-Word Search -> 2:11.0800000000:6 6:1.8500000000:1
+smart [  hash  ] Single-Word Search -> 2:11.0800000000:6 6:1.8500000000:1
+smart [hash.] Single-Word Search -> 2:11.0800000000:6 6:1.8500000000:1
+smart ["hash] Single-Word Search -> 2:11.0800000000:6 6:1.8500000000:1
+smart [hash collision] Phrase Search ->
+smart [collision hash] Phrase Search ->
+smart ["inverted index"] Phrase Search -> 5:17.3900000000:2 2:10.5400000000:1
+smart ["Inverted   INDEX"] Phrase Search -> 5:17.3900000000:2 2:10.5400000000:1
+smart [data AND structure] Boolean AND Search -> 1:8.2400000000:6 3:5.5700000000:4 2:2.9000000000:2
+smart [data and structures AND search] Boolean AND Search -> 1:10.8000000000:8 3:10.1300000000:8 6:7.4600000000:6
+smart [stack OR heap OR trie] Boolean OR Search -> 4:9.2400000000:5 3:4.5100000000:2 1:2.2500000000:1 6:1.8500000000:1
+smart [hash AND heap OR trie] Boolean AND Search ->
+smart [hash OR] Boolean OR Search -> 2:11.0800000000:6 6:1.8500000000:1
+smart [AND] INVALID ->
+smart [OR and] INVALID ->
+smart [""] Phrase Search ->
+smart ["] INVALID ->
+smart [!!!] INVALID ->
+smart [] INVALID ->
+smart [   ] INVALID ->
+smart [hash AND hash] Boolean AND Search -> 2:22.1700000000:12 6:3.6900000000:2
+smart [search-engine] Single-Word Search ->
+smart [first-in] Single-Word Search ->
+smart [hash NOT table] Phrase Search ->
+smart [max heap] Phrase Search -> 4:33.2500000000:3
+smart ["max heap" ] Phrase Search -> 4:33.2500000000:3
+smart [zzz] Single-Word Search ->
+smart [zzz OR hash] Boolean OR Search -> 2:11.0800000000:6 6:1.8500000000:1
+smart [zzz AND hash] Boolean AND Search ->
+smart [the] Single-Word Search -> 4:6.6800000000:5 5:4.0100000000:3 1:2.6700000000:2 2:1.3400000000:1
+smart [a] Single-Word Search -> 2:8.0000000000:8 3:8.0000000000:8 4:7.0000000000:7 1:5.0000000000:5 5:2.0000000000:2 6:2.0000000000:2
+smart [w1] Single-Word Search ->
+smart [w1 AND w2] Boolean AND Search ->
+smart [w3 OR w4 OR w5] Boolean OR Search ->
+smart ["w1 w2"] Phrase Search ->
+smart ["w1 w1"] Phrase Search ->
+suggest a 3: a algorithms all
+suggest a 10: a algorithms all allow also among an and are array
+suggest b 3: be before binary
+suggest b 10: be before binary boolean bucket building by
+suggest c 3: called can chaining
+suggest c 10: called can chaining child children collection collections collision combines common
+suggest d 3: data deletion different
+suggest d 10: data deletion different divides document documents down dynamic
+suggest e 3: each efficient efficiently
+suggest e 10: each efficient efficiently element elements engine engineering engines entries equal
+suggest f 3: fast features find
+suggest f 10: fast features find first follows for frequency from function fundamental
+suggest g 3: greater
+suggest g 10: greater
+suggest h 3: half handling hash
+suggest h 10: half handling hash heap heapify hierarchical highly history
+suggest i 3: identifiers implemented in
+suggest i 10: identifiers implemented in include index indexed indexes indexing information insert
+suggest j 3:
+suggest j 10:
+suggest k 3: key keys
+suggest k 10: key keys
+suggest l 3: large last like
+suggest l 10: large last like linear linked list lists local locates logarithmic
+suggest m 3: maintain maintains maps
+suggest m 10: maintain maintains maps matching max maximum memory mini
+suggest n 3: next node nodes
+suggest n 10: next node nodes non normalization
+suggest o 3: occurs of on
+suggest o 10: occurs of on operations or order organize organizes out outperform
+suggest p 3: parent performed performs
+suggest p 10: parent performed performs phrase phrases placing pointer points pop positional
+suggest q 3: queries queue queues
+suggest q 10: queries queue queues
+suggest r 3: ranked ranking records
+suggest r 10: ranked ranking records relevance rely results retrieval root
+suggest s 3: same satisfies scanning
+suggest s 10: same satisfies scanning scans science score search searching separate sequentially
+suggest t 3: table tables term
+suggest t 10: table tables term text than that the their time to
+suggest u 3: undo union university
+suggest u 10: undo union university up use used uses using
+suggest v 3: value values vocabulary
+suggest v 10: value values vocabulary
+suggest w 3: when where whereas
+suggest w 10: when where whereas while word words
+suggest x 3:
+suggest x 10:
+suggest y 3:
+suggest y 10:
+suggest z 3:
+suggest z 10:
+suggest [sea]: search searching
+suggest [HE]: heap heapify
+suggest [tr]: traversal tree trees trie tries
+suggest [in]: in include index indexed indexes indexing information insert insertion intersection inverse inverted
+suggest [zz]:
+suggest []:
+suggest [w1]:
+suggest [!]:
+snippet 0 [hash] 
+snippet 0 [trie] 
+snippet 0 [or] 
+snippet 0 [Heap] 
+snippet 0 [missing] 
+snippet 0 [] 
+snippet 1 [hash] Data structures are a fundamental concept in computer science and software engineering. A ...
+snippet 1 [trie] Data structures are a fundamental concept in computer science and software engineering. A ...
+snippet 1 [or] ...ware engineering. A data structure organizes and stores data in memory so that operations ...
+snippet 1 [Heap] Data structures are a fundamental concept in computer science and software engineering. A ...
+snippet 1 [missing] Data structures are a fundamental concept in computer science and software engineering. A ...
+snippet 1 [] Data structures are a fundamental concept in computer science and software engineering. A ...
+snippet 2 [hash] A hash table is a data structure that maps keys to values for highly efficient lookup. In ...
+snippet 2 [trie] ...chaining stores a linked list of entries at each hash bucket. Hash tables provide fast ave...
+snippet 2 [or] ...tructure that maps keys to values for highly efficient lookup. In an inverted index, a has...
+snippet 2 [Heap] A hash table is a data structure that maps keys to values for highly efficient lookup. In ...
+snippet 2 [missing] A hash table is a data structure that maps keys to values for highly efficient lookup. In ...
+snippet 2 [] A hash table is a data structure that maps keys to values for highly efficient lookup. In ...
+snippet 3 [hash] Trees are hierarchical data structures composed of a root node and child nodes. A binary s...
+snippet 3 [trie] ...earch, insertion, and traversal. A trie, also called a prefix tree, is a specialized tree ...
+snippet 3 [or] ...s. A binary search tree maintains sorted order to allow fast binary search, insertion, and...
+snippet 3 [Heap] Trees are hierarchical data structures composed of a root node and child nodes. A binary s...
+snippet 3 [missing] Trees are hierarchical data structures composed of a root node and child nodes. A binary s...
+snippet 3 [] Trees are hierarchical data structures composed of a root node and child nodes. A binary s...
+snippet 4 [hash] A heap is a complete binary tree that satisfies the heap property. In a max heap, the key ...
+snippet 4 [trie] A heap is a complete binary tree that satisfies the heap property. In a max heap, the key ...
+snippet 4 [or] ...t each parent node is greater than or equal to the keys of its children, placing the maxim...
+snippet 4 [Heap] A heap is a complete binary tree that satisfies the heap property. In a max heap, the key ...
+snippet 4 [missing] A heap is a complete binary tree that satisfies the heap property. In a max heap, the key ...
+snippet 4 [] A heap is a complete binary tree that satisfies the heap property. In a max heap, the key ...
+snippet 5 [hash] An information retrieval system or mini search engine indexes a collection of local text d...
+snippet 5 [trie] An information retrieval system or mini search engine indexes a collection of local text d...
+snippet 5 [or] An information retrieval system or mini search engine indexes a collection of local text d...
+snippet 5 [Heap] An information retrieval system or mini search engine indexes a collection of local text d...
+snippet 5 [missing] An information retrieval system or mini search engine indexes a collection of local text d...
+snippet 5 [] An information retrieval system or mini search engine indexes a collection of local text d...
+snippet 6 [hash] ...Efficient indexing structures like hash tables and tries outperform linear scanning on lar...
+snippet 6 [trie] ...ng structures like hash tables and tries outperform linear scanning on large text collecti...
+snippet 6 [or] Searching and sorting algorithms are core topics in a university data structures course. L...
+snippet 6 [Heap] ...canning on large text collections. Heap sort and priority queues rely on heapify up and he...
+snippet 6 [missing] Searching and sorting algorithms are core topics in a university data structures course. L...
+snippet 6 [] Searching and sorting algorithms are core topics in a university data structures course. L...
+snippet 7 [hash] 
+snippet 7 [trie] 
+snippet 7 [or] 
+snippet 7 [Heap] 
+snippet 7 [missing] 
+snippet 7 [] 
+history 47 searches 47
+history PHRASE|0|"w1 w1"
+history PHRASE|0|"w1 w2"
+history BOOLEAN_OR|0|w3 OR w4 OR w5
+history BOOLEAN_AND|0|w1 AND w2
+history KEYWORD|0|w1
+history KEYWORD|6|a
+history KEYWORD|4|the
+history BOOLEAN_AND|0|zzz AND hash
+history BOOLEAN_OR|2|zzz OR hash
+history KEYWORD|0|zzz
+history PHRASE|1|"max heap"
+history PHRASE|1|"max heap"
+history PHRASE|0|"hash not table"
+history KEYWORD|0|firstin
+history KEYWORD|0|searchengine
+history BOOLEAN_AND|2|hash AND hash
+history BOOLEAN_OR|2|hash
+history BOOLEAN_AND|0|hash AND heap AND trie
+history BOOLEAN_OR|4|stack OR heap OR trie
+history BOOLEAN_AND|3|data AND structures AND search
+history BOOLEAN_AND|3|data AND structure
+history PHRASE|2|"inverted index"
+history PHRASE|2|"inverted index"
+history PHRASE|0|"collision hash"
+history PHRASE|0|"hash collision"
+history KEYWORD|2|hash
+history KEYWORD|2|hash
+history KEYWORD|2|hash
+history KEYWORD|2|hash
+history KEYWORD|2|hash
+history BOOLEAN_AND|3|data AND structure
+history KEYWORD|2|hash
+history KEYWORD|2|heap
+history PHRASE|3|"data structures"
+history PHRASE|2|"inverted index"
+history BOOLEAN_OR|4|stack OR heap OR trie
+history BOOLEAN_AND|3|data AND structures AND search
+history KEYWORD|2|hash
+history KEYWORD|0|dijikistra
+history KEYWORD|0|dijikistra
+history KEYWORD|0|dijkistra
+history PHRASE|0|"hash queue"
+history PHRASE|2|"inverted index"
+history BOOLEAN_OR|6|data OR structure OR search
+history BOOLEAN_AND|3|data AND structure AND search
+history KEYWORD|2|hash
+history KEYWORD|0|dsa
